@@ -36,3 +36,6 @@ A python script for zipping a file into smaller zip files. Made it for myself to
 
 ## [Hear The Color](https://c-poramet.github.io/hear_the_colors/)
 A site to turn an audio file into a color using a certain set of configuration, mostly by birthdays. I have no idea what is the purpose of this thing.
+
+## [YTDLP Helper](https://c-poramet.github.io/ytdlp-helper/)
+As the name suggested... it helps with yt-dlp commands.
