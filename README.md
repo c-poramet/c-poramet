@@ -39,3 +39,6 @@ A site to turn an audio file into a color using a certain set of configuration, 
 
 ## [YTDLP Helper](https://c-poramet.github.io/ytdlp-helper/)
 As the name suggested... it helps with yt-dlp commands.
+
+## [Mind Palace Compressor](https://c-poramet.github.io/mindPalaceHelper/)
+It compresses a set of data to help with using method of loci. Useful when the data has many repetitions like phone numbers.
